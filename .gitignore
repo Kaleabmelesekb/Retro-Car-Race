@@ -1,0 +1,19 @@
+# Godot
+.godot/
+.import/
+*.translation
+# Exports
+build/
+/android/
+*.apk
+*.aab
+*.exe
+*.x86_64
+*.pck
+# Tooling
+__pycache__/
+*.pyc
+.venv/
+# OS
+.DS_Store
+Thumbs.db
