@@ -74,6 +74,8 @@ jobs:
 
       - name: Export debug APK
         run: |
+          ls ~/.local/share/godot/export_templates/*/ | head -40
+          ls -la .godot | head; ls ~/.config/godot
           mkdir -p build/android
           godot --headless --verbose --path . --export-debug "Android" build/android/apex89-debug.apk
           ls -la build/android
