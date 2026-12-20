@@ -76,11 +76,12 @@ def build(layout):
         else:
             raise ValueError("bad token " + raw)
     # close the circuit: return to y=0 and straighten out
-    state["w_target"] = 1.0
     final_n = 60
     y0 = last_y()
     for n in range(final_n):
-        add_seg(0.0, ease_in_out(y0, 0.0, n / final_n))
+        state["w"] += (1.0 - state["w"]) * 0.12  # width converges faster so the lap seam is clean
+        segs.append({"curve": 0.0, "y": ease_in_out(y0, 0.0, (n + 1) / final_n), "width": state["w"],
+                     "zone": state["zone"], "surface": state["surface"]})
     return segs
 
 

@@ -187,8 +187,11 @@ func request_save_progress() -> void:
 
 
 # ------------------------------------------------------------------ convenience
-func get_setting(key: String) -> Variant:
-	return settings.get(key, default_settings().get(key))
+func get_setting(key: String, fallback: Variant = null) -> Variant:
+	if settings.has(key):
+		return settings[key]
+	var d: Variant = default_settings().get(key)
+	return fallback if d == null else d
 
 
 func set_setting(key: String, value: Variant) -> void:
