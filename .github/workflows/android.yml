@@ -24,7 +24,13 @@ jobs:
       - name: Locate preinstalled Android SDK
         run: |
           echo "ANDROID_SDK_ROOT=/usr/local/lib/android/sdk" >> "$GITHUB_ENV"
-          ls /usr/local/lib/android/sdk/build-tools
+          cd /usr/local/lib/android/sdk
+          ls build-tools cmdline-tools platforms || true
+          if [ ! -e cmdline-tools/latest ]; then
+            V=$(ls cmdline-tools | head -1)
+            sudo ln -s "$V" cmdline-tools/latest
+          fi
+          ls cmdline-tools/latest/bin
 
       - name: Download Godot and export templates
         run: |
@@ -65,7 +71,7 @@ jobs:
       - name: Export debug APK
         run: |
           mkdir -p build/android
-          godot --headless --path . --export-debug "Android" build/android/apex89-debug.apk
+          godot --headless --verbose --path . --export-debug "Android" build/android/apex89-debug.apk
           ls -la build/android
 
       - uses: actions/upload-artifact@v4
