@@ -399,3 +399,51 @@ func draw_synth_backdrop() -> void:
 	for k in range(-10, 11):
 		var xe: float = cx + float(k) * 80.0
 		draw_line(Vector2(cx + float(k) * 6.0, hor), Vector2(xe, h), Color(gl, 0.35), 1.0)
+
+
+# ---------------------------------------------------------------- shared drawing helpers
+func panel(r: Rect2, accent: Color = Palette.CYAN, alpha: float = 0.7) -> void:
+	draw_rect(r, Color(0.03, 0.02, 0.1, alpha))
+	draw_rect(Rect2(r.position.x, r.position.y, r.size.x, 1.0), accent)
+	draw_rect(Rect2(r.position.x, r.position.y + r.size.y - 1.0, r.size.x, 1.0), Color(accent, 0.35))
+
+
+func stat_bar(x: float, y: float, w: float, f: float, label: String, col: Color = Palette.CYAN) -> void:
+	PixelFont.draw_text(self, label, Vector2(x, y), 1.0, Palette.CREAM)
+	var bx: float = x + 70.0
+	var bw: float = w - 70.0
+	draw_rect(Rect2(bx, y, bw, 7.0), Color(0, 0, 0, 0.6))
+	var cells: int = 10
+	for i in cells:
+		if float(i) / float(cells) < f - 0.001:
+			draw_rect(Rect2(bx + 1.0 + (bw - 2.0) / float(cells) * float(i), y + 1.0, (bw - 2.0) / float(cells) - 1.0, 5.0), col)
+
+
+func wrap_text(text: String, max_chars: int) -> Array:
+	var lines: Array = []
+	var cur: String = ""
+	for word in text.split(" ", false):
+		if cur == "":
+			cur = word
+		elif cur.length() + 1 + word.length() <= max_chars:
+			cur += " " + word
+		else:
+			lines.append(cur)
+			cur = word
+	if cur != "":
+		lines.append(cur)
+	return lines
+
+
+func draw_wrapped(text: String, pos: Vector2, max_chars: int, scale: float, color: Color, line_h: float = 10.0) -> float:
+	var y: float = pos.y
+	for l in wrap_text(text, max_chars):
+		PixelFont.draw_text(self, String(l), Vector2(pos.x, y), scale, color)
+		y += line_h
+	return y
+
+
+func focused_desc() -> String:
+	if focus >= 0 and focus < items.size():
+		return String((items[focus] as Dictionary).get("desc", ""))
+	return ""
