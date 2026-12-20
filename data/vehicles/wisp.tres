@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="VehicleData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/vehicle_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "wisp"
+display_name = "WISP LITE"
+category = "LIGHTWEIGHT RACING COUPE"
+model = "wisp"
+engine = "wisp"
+cost = 1200
+description = "Featherweight and razor sharp. Brilliant brakes and grip, but it runs out of top speed first."
+top_speed = 252.0
+accel = 0.84
+brake = 0.9
+handling = 0.96
+drift = 0.5
+offroad = 0.3
+half_width = 0.105
+mass = 0.75
+gears = 6

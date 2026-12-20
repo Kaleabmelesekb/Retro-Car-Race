@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="VehicleData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/vehicle_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "thunder"
+display_name = "THUNDERCLAP V8"
+category = "AMERICAN MUSCLE CAR"
+model = "thunder"
+engine = "thunder"
+cost = 3500
+description = "Brutal acceleration and a deep rumble. Heavy in the corners: brake early and steer with intent."
+top_speed = 292.0
+accel = 0.92
+brake = 0.52
+handling = 0.5
+drift = 0.68
+offroad = 0.3
+half_width = 0.15
+mass = 1.35
+gears = 5

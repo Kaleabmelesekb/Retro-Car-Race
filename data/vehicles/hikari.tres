@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="VehicleData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/vehicle_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "hikari"
+display_name = "HIKARI GT-X"
+category = "JAPANESE 80s SPORTS CAR"
+model = "hikari"
+engine = "hikari"
+cost = 0
+description = "Tail-happy and playful. Slides early, holds long drifts and fires out of corners with a big exit boost."
+top_speed = 272.0
+accel = 0.66
+brake = 0.7
+handling = 0.84
+drift = 0.9
+offroad = 0.35
+half_width = 0.14
+mass = 0.95
+gears = 6

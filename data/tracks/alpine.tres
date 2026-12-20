@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/track_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "alpine"
+display_name = "ALPINE PASS"
+subtitle = "SNOW-CAPPED SWITCHBACKS"
+environment = "alpine"
+laps = 3
+rivals = 7
+traffic = 0.15
+difficulty = 2
+par_lap_time = 78.0
+scenery_seed = 22
+music = "alpine"
+unlock_after = "coast"
+description = "Tight hairpins, steep climbs and guardrails on the cliff edge. Brake early, drift late."
+layout = "Z forest; W 0.9; S 30; C 90 3 14; S 20; C 80 -4 12; S 30; C 100 4.5 16; H 120 -30;\nZ cliffs; W 0.85; C 80 -5 0; S 20; C 90 5 10; C 80 -5 -4; S 30; H 100 24; C 100 4 12;\nZ snow; C 90 -4.5 -16; S 30; C 70 5.5 0; C 70 -5.5 0; S 40; H 110 -22; C 100 3.5 0;\nZ forest; W 1.0; S 50; C 80 -3 10; S 40; C 90 4 -12; S 60; H 90 12; C 90 -3 -12; S 70"

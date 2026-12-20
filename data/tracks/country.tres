@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/track_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "country"
+display_name = "COUNTRYSIDE"
+subtitle = "WINDMILLS AND WHEAT"
+environment = "country"
+laps = 3
+rivals = 7
+traffic = 0.2
+difficulty = 4
+par_lap_time = 76.0
+scenery_seed = 55
+music = "country"
+unlock_after = "desert"
+description = "Rolling green hills, wooden fences and sleepy villages. Roller-coaster crests hide the next corner."
+layout = "Z fields; S 40; H 80 14; H 80 -14; C 90 3 0; S 40; H 90 18; C 80 -4 -18; S 30;\nZ village; W 0.95; C 70 4 0; C 70 -4 0; S 40; H 90 12; C 100 3.5 -12; S 60;\nZ fields; H 80 20; H 80 -20; C 90 -4.5 0; S 30; C 90 4.5 0; S 50; H 120 16; C 100 -3 -16; S 70;\nZ village; C 80 5 0; S 30; C 70 -5 0; S 50; H 90 10; H 90 -10; C 120 3 0; S 90"

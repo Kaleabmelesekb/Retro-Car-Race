@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/track_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "coast"
+display_name = "SUNSET COAST"
+subtitle = "PALM-LINED SEA ROAD"
+environment = "coast"
+laps = 3
+rivals = 7
+traffic = 0.0
+difficulty = 1
+par_lap_time = 66.0
+scenery_seed = 11
+music = "coast"
+unlock_after = ""
+description = "Warm tarmac, orange skies and long, flowing sweepers along the ocean. The perfect warm-up."
+layout = "Z beach; S 40; C 80 2 0; S 30; C 100 -2.5 10; S 40; H 120 14;\nZ town; C 100 3 -6; S 50; C 80 -3 0; C 90 3.5 0; S 80; H 100 -12;\nZ cliffs; C 110 -4 8; S 30; C 90 4.5 16; S 40; C 120 -3.5 -12; S 50; C 70 4 0; S 40;\nZ beach; C 100 2.5 0; S 60; H 140 20; C 100 -3 -20; S 60; C 90 3 0; S 90"

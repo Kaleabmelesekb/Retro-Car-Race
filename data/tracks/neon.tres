@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/track_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "neon"
+display_name = "NEON DISTRICT"
+subtitle = "CITY LIGHTS NEVER SLEEP"
+environment = "neon"
+laps = 3
+rivals = 7
+traffic = 0.35
+difficulty = 3
+par_lap_time = 74.0
+scenery_seed = 33
+music = "neon"
+unlock_after = "alpine"
+description = "A rain-bright downtown boulevard with traffic. Wide lanes, sudden chicanes, and light everywhere."
+layout = "Z downtown; W 1.1; S 60; C 80 3 0; S 40; C 80 -3 0; S 30; C 60 4 0; C 60 -4 0; S 80;\nZ strip; H 90 16; C 100 3.5 8; S 40; C 100 -3.5 -8; S 60; C 80 5 0; S 20; C 80 -5 0; S 60; H 100 -16;\nZ downtown; C 120 3 0; S 100; C 70 -4.5 0; S 30; C 70 4.5 0; S 60; H 80 10; C 90 -3.5 -10; S 70;\nZ strip; C 100 4 0; S 40; C 60 -5 0; S 120"

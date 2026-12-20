@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/track_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "midnight"
+display_name = "MIDNIGHT EXPRESS"
+subtitle = "DARK HIGHWAY, DISTANT CITY"
+environment = "midnight"
+laps = 3
+rivals = 7
+traffic = 0.3
+difficulty = 5
+par_lap_time = 88.0
+scenery_seed = 66
+music = "midnight"
+unlock_after = "country"
+description = "Wet tarmac, a dark horizon and a skyline far away. Fast, long and unforgiving."
+layout = "Z highway; U 1; S 100; C 120 2.5 0; S 60; H 120 24; C 110 -3.5 -24; S 50; U 0;\nZ outskirts; C 90 4.5 0; C 90 -4.5 0; S 70; H 100 -16; C 120 3.5 16; S 60; C 80 -5.5 0; S 40; C 80 5.5 0; S 60;\nZ highway; U 1; C 160 3 0; S 120; H 100 18; C 110 -4 -18; S 90; C 100 4 0; S 60; U 0;\nZ outskirts; C 90 -5 10; S 30; C 90 5 -10; S 60; H 120 -12; C 100 3 12; S 140"

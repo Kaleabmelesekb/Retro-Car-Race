@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="VehicleData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/vehicle_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "ridge"
+display_name = "RIDGEBACK RALLY"
+category = "RETRO RALLY CAR"
+model = "ridge"
+engine = "ridge"
+cost = 2200
+description = "Built for loose surfaces. Slides forever, shrugs off the grass and shrugs off the occasional bump."
+top_speed = 246.0
+accel = 0.72
+brake = 0.64
+handling = 0.78
+drift = 0.96
+offroad = 0.92
+half_width = 0.125
+mass = 1.05
+gears = 5

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/track_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "desert"
+display_name = "DESERT RUN"
+subtitle = "SUN-BAKED HIGHWAY"
+environment = "desert"
+laps = 3
+rivals = 7
+traffic = 0.1
+difficulty = 3
+par_lap_time = 82.0
+scenery_seed = 44
+music = "desert"
+unlock_after = "neon"
+description = "Endless straights between red mesas, broken by blind crests and a few savage bends."
+layout = "Z flats; S 120; H 80 22; C 120 2 -22; S 100; C 100 -3 0; S 80; H 100 -18;\nZ mesas; C 90 4 10; S 60; H 90 26; C 80 -4.5 -26; S 60; C 120 3 0; S 90; C 70 -5 0; S 40;\nZ flats; H 120 14; S 70; C 100 3.5 -14; S 120; C 90 -3 0; S 100; H 100 16; H 100 -16; S 60;\nZ mesas; C 100 4 0; S 60; C 80 -4 0; S 130"

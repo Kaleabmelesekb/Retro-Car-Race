@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="VehicleData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/vehicle_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "vortex"
+display_name = "VORTEX ZERO"
+category = "EXOTIC SUPERCAR"
+model = "vortex"
+engine = "vortex"
+cost = 6000
+description = "The fastest thing on the road. Twitchy at full speed, so every correction has to be precise."
+top_speed = 332.0
+accel = 0.78
+brake = 0.82
+handling = 0.64
+drift = 0.55
+offroad = 0.22
+half_width = 0.155
+mass = 1.1
+gears = 7

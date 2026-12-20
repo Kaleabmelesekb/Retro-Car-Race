@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="VehicleData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/vehicle_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = "aurelia"
+display_name = "AURELIA CORSA"
+category = "EUROPEAN SPORTS COUPE"
+model = "aurelia"
+engine = "aurelia"
+cost = 0
+description = "Balanced and graceful. A classic coupe that forgives mistakes and rewards smooth lines."
+top_speed = 285.0
+accel = 0.58
+brake = 0.66
+handling = 0.7
+drift = 0.6
+offroad = 0.4
+half_width = 0.135
+mass = 1.0
+gears = 6
