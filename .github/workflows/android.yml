@@ -31,6 +31,9 @@ jobs:
             sudo ln -s "$V" cmdline-tools/latest
           fi
           ls cmdline-tools/latest/bin
+          yes | sudo -E env "PATH=$PATH" sdkmanager --licenses > /dev/null || true
+          sudo -E env "PATH=$PATH" sdkmanager --install "platform-tools" "build-tools;34.0.0" "platforms;android-34" || true
+          ls build-tools
 
       - name: Download Godot and export templates
         run: |
